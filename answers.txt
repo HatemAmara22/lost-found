@@ -68,3 +68,28 @@ Question 5:
 Question 6:
 - What the browser shows for /item/999: Because no item has id === '999', items.find() returns undefined, so the screen renders the fallback view showing "This item does not exist (anymore)." along with a "Back to the list" link.
 - Confirmation dialog in the browser: No, it does not appear. Alert.alert() only triggers native alert dialogs on mobile devices or emulators (Android/iOS) and does nothing in a web browser.
+
+
+EXERCISE 8: NAVIGATION MAP
+--------------------------------------------------
+
++-----------------------------------+
+
+|         Index (/)                 |
+|  Context: items                   |
++-----------------------------------+
+
+   |                             |
+   | Tap "+ Report an item"      | Tap an ItemCard
+   v                             v
++-----------------------+     +-----------------------------------+
+
+|  AddScreen (/add)     |     |  ItemScreen (/item/[id])          |
+|  [Modal]              |     |  Context: items, toggleClaimed,   |
+|  Context: addItem     |     |           removeItem              |
++-----------------------+     +-----------------------------------+
+
+   |                             |
+   | Save -> router.back()       | Confirm Remove -> router.back()
+   | (or close modal)            | (or header Back / "Back to list")
+   +------------->---------------+-------------> Index (/)
