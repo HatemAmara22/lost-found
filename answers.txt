@@ -124,3 +124,8 @@ Without the "if (loaded)" check, the second useEffect would run immediately on t
 
 Question 3:
 If you close the gallery without choosing anything, "result.canceled" contains the boolean value true (and no photo URI is set).
+
+
+Question 4:
+On modern Android and iOS systems, the gallery picker (launchImageLibraryAsync) uses the operating system's native system photo picker, which runs outside the app and only grants the app access to the single specific image the user selects—no broad permission is required. By contrast, taking a photo (launchCameraAsync) activates the device's physical camera sensor directly inside the app, which requires explicit user permission for privacy and security.
+
