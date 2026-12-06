@@ -53,5 +53,4 @@ Question 2:
 - Where the word comes from: It comes from React Native's Platform.OS property, which automatically detects and returns the operating system the app is currently running on (such as "android", "ios", or "web").
 
 Question 3:
-Both index.tsx (home screen) and add.tsx (report screen) consume the same shared ItemsContext via the useItems() hook. When AddScreen calls addItem(), it updates the central items state inside ItemsProvider. Because ItemsProvider wraps the entire navigation stack in _layout.tsx, React automatically re-renders Index with the updated list when returning to it.
-
+Both index.tsx (home screen) and add.tsx (report screen) consume the same shared ItemsContext via the useItems() hook. When AddScreen calls addItem(), it updates the central items state inside ItemsProvider. Because ItemsProvider wraps the entire navigation stack in _layout.tsx, React automatically re-renders Index with the updated list when returning to it. 
