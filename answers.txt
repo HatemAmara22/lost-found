@@ -64,3 +64,7 @@ Question 5:
 - Counter line changes: The count of items "still waiting for their owner" decreases by 1, while the total number of reported items stays the same.
 - iPhone appearance: Because React Native's <Switch> renders each operating system's native control, a classmate on an iPhone will see the standard iOS toggle switch (a rounded pill track with a sliding circular thumb that turns green when active) instead of Android's Material Design switch.
 
+
+Question 6:
+- What the browser shows for /item/999: Because no item has id === '999', items.find() returns undefined, so the screen renders the fallback view showing "This item does not exist (anymore)." along with a "Back to the list" link.
+- Confirmation dialog in the browser: No, it does not appear. Alert.alert() only triggers native alert dialogs on mobile devices or emulators (Android/iOS) and does nothing in a web browser.
