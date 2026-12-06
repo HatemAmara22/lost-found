@@ -58,3 +58,9 @@ Both index.tsx (home screen) and add.tsx (report screen) consume the same shared
 Question 4:
 - How the screen knows which item to show: It reads the dynamic "id" parameter from the route URL (/item/[id]) and searches the items array from useItems() using items.find((candidate) => candidate.id === id) to find the matching item object.
 - Hook used: useLocalSearchParams (imported from expo-router).  
+
+Question 5:
+- Card changes: The card becomes semi-transparent (opacity drops to 0.6 via styles.cardClaimed) and a green "✓ Claimed" badge appears at the bottom.
+- Counter line changes: The count of items "still waiting for their owner" decreases by 1, while the total number of reported items stays the same.
+- iPhone appearance: Because React Native's <Switch> renders each operating system's native control, a classmate on an iPhone will see the standard iOS toggle switch (a rounded pill track with a sliding circular thumb that turns green when active) instead of Android's Material Design switch.
+
