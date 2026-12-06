@@ -46,6 +46,7 @@ EXERCISE QUESTIONS
 Question 1:
 - Error message: Property 'claimed' is missing in type '{ id: string; title: string; place: string; }' but required in type 'Item'.
 - Why TypeScript complains: In Exercise 1.1, we updated the Item type definition to require a boolean property named "claimed". Because the objects in STARTER_ITEMS inside index.tsx do not include this new field yet, TypeScript flags a type mismatch error.
+<<<<<<< HEAD
 Question 2:
 - Counter line: Displays the total number of items in the list and how many are still unclaimed (initially: "3 items reported · 2 still waiting for their owner").
 - Footer: Displays "Running on android" (when tested on the Android emulator).

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { StyleSheet, Text, View } from "react-native";
 type Props = {
   title: string;
@@ -38,3 +39,35 @@ const styles = StyleSheet.create({
     fontWeight: "600",
   },
 });
+=======
+import { StyleSheet, Text, View } from 'react-native';
+type Props = {
+title: string;
+place: string;
+};
+export default function ItemCard({ title, place }: Props) {
+return (
+<View style={styles.card}>
+<Text style={styles.title}>{title}</Text>
+<Text style={styles.place}>📍 {place}</Text>
+</View>
+);
+}
+const styles = StyleSheet.create({
+card: {
+backgroundColor: '#ffffff',
+borderRadius: 15,
+padding: 16,
+borderWidth: 1,
+borderColor: '#e5e7eb',
+},
+title: {
+fontSize: 13,
+fontWeight: '600',
+},
+place: {
+marginTop: 4,
+color: '#6b7230',
+},
+});
+>>>>>>> acacd5bb5475d3251c53ee4e2d4c035b19275e72
