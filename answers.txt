@@ -93,3 +93,15 @@ EXERCISE 8: NAVIGATION MAP
    | Save -> router.back()       | Confirm Remove -> router.back()
    | (or close modal)            | (or header Back / "Back to list")
    +------------->---------------+-------------> Index (/)
+
+FINAL QUESTIONS
+--------------------------------------------------
+
+1. Why did the list have to move from index.tsx into a context?
+Local state defined inside index.tsx is private to that screen and cannot be read or modified by other screens. Moving the list into ItemsContext lifts the state above the navigation stack in _layout.tsx so that index.tsx, add.tsx, and item/[id].tsx can all share and update the same data.
+
+2. What do the square brackets in item/[id].tsx mean?
+They define a dynamic route in Expo Router. Instead of matching a fixed path, [id] acts as a URL parameter placeholder that matches any value in that segment (e.g., /item/1 or /item/42) and passes it to the screen as the id parameter.
+
+3. What does router.back() do to the stack?
+It pops (removes) the current screen from the top of the navigation stack, navigating back to the previous screen underneath it.
