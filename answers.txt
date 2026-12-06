@@ -105,3 +105,20 @@ They define a dynamic route in Expo Router. Instead of matching a fixed path, [i
 
 3. What does router.back() do to the stack?
 It pops (removes) the current screen from the top of the navigation stack, navigating back to the previous screen underneath it.
+
+TP 3: ANSWERS
+==================================================
+
+EXERCISE QUESTIONS
+--------------------------------------------------
+
+Question 1:
+(Check your package.json under "dependencies" for the exact versions installed on your machine, e.g.:)
+- "expo-image-picker": "~16.0.x" (or your installed version)
+- "expo-location": "~18.0.x" (or your installed version)
+- "@react-native-async-storage/async-storage": "2.1.x" (or your installed version)
+
+
+Question 2:
+Without the "if (loaded)" check, the second useEffect would run immediately on the very first render while "items" is still initialized to its empty array [] (before AsyncStorage finishes reading the saved data). It would overwrite the stored list on the device with an empty array, erasing all previously saved items every time the app starts.
+

@@ -3,6 +3,7 @@ import { Link } from 'expo-router';
 import { FlatList, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import ItemCard from '@/components/ItemCard';
 import { useItems } from '@/context/ItemsContext';
+const { items, loaded } = useItems();
 export default function Index() {
 const { items } = useItems();
 const waiting = items.filter((item) => !item.claimed).length;
@@ -87,7 +88,7 @@ renderItem={({ item }) => <ItemCard title={item.title} place={item.place} />}
 ItemSeparatorComponent={Separator}
 ListEmptyComponent={<Text>Nothing reported yet.</Text>}
 />
->>>>>>> acacd5bb5475d3251c53ee4e2d4c035b19275e72
+
 </View>
 );
 }
@@ -104,7 +105,7 @@ count: {
 color: '#6b7280',
 marginBottom: 12,
 },
-<<<<<<< HEAD
+
 =======
 form: {
 gap: 8,
@@ -118,20 +119,20 @@ borderRadius: 8,
 padding: 12,
 fontSize: 16,
 },
->>>>>>> acacd5bb5475d3251c53ee4e2d4c035b19275e72
+
 button: {
 backgroundColor: '#2563eb',
 borderRadius: 8,
 padding: 14,
 alignItems: 'center',
-<<<<<<< HEAD
+
 
 marginBottom: 16,
-=======
+
 },
 buttonDisabled: {
 opacity: 0.4,
->>>>>>> acacd5bb5475d3251c53ee4e2d4c035b19275e72
+
 },
 buttonText: {
 color: '#ffffff',
@@ -147,6 +148,6 @@ textAlign: 'center',
 color: '#9ca3af',
 paddingTop: 8,
 },
-=======
->>>>>>> acacd5bb5475d3251c53ee4e2d4c035b19275e72
+
+
 });
