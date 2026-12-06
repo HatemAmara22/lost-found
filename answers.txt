@@ -122,3 +122,5 @@ Question 1:
 Question 2:
 Without the "if (loaded)" check, the second useEffect would run immediately on the very first render while "items" is still initialized to its empty array [] (before AsyncStorage finishes reading the saved data). It would overwrite the stored list on the device with an empty array, erasing all previously saved items every time the app starts.
 
+Question 3:
+If you close the gallery without choosing anything, "result.canceled" contains the boolean value true (and no photo URI is set).
