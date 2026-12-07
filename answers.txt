@@ -134,4 +134,14 @@ Question 5:
 - First number (e.g., 37.42199): Latitude (north-south position).
 - Second number (e.g., -122.08400): Longitude (east-west position).
 
+Question 6:
+- Apps offered by the share sheet: The system share sheet offers installed messaging, email, and note/clipboard apps on the emulator (such as Messages, Gmail, Chrome, Drive, or Copy to clipboard).
+- Why an item without a location shows no map link: In src/app/item/[id].tsx, the link is conditionally rendered with "{item.latitude !== undefined && (...)}". When an item is saved without using location, its latitude property is undefined, so React skips rendering the Pressable map link.
 
+Question 7:
+- What the app shows: Instead of crashing, the app displays a native alert dialog with the message "Location access was refused." and safely aborts fetching the GPS position.
+- Lines responsible in src/app/add.tsx:
+  if (status !== 'granted') {
+    Alert.alert('Location access was refused.');
+    return;
+  }
