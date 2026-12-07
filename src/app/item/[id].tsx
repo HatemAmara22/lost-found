@@ -1,15 +1,15 @@
 import { useItems } from "@/context/ItemsContext";
 import { Link, router, Stack, useLocalSearchParams } from "expo-router";
 import {
-    Alert,
-    Image,
-    Linking,
-    Pressable,
-    Share,
-    StyleSheet,
-    Switch,
-    Text,
-    View,
+  Alert,
+  Image,
+  Linking,
+  Pressable,
+  Share,
+  StyleSheet,
+  Switch,
+  Text,
+  View,
 } from "react-native";
 export default function ItemScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
