@@ -88,7 +88,8 @@ renderItem={({ item }) => <ItemCard title={item.title} place={item.place} />}
 ItemSeparatorComponent={Separator}
 ListEmptyComponent={<Text>Nothing reported yet.</Text>}
 />
-
+<ItemCard title={item.title} place={item.place} claimed={item.claimed} photoUri=
+{item.photoUri} />
 </View>
 );
 }

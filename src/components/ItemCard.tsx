@@ -1,13 +1,14 @@
-<<<<<<< HEAD
-import { StyleSheet, Text, View } from "react-native";
+import { Image, StyleSheet, Text, View } from "react-native";
 type Props = {
   title: string;
   place: string;
   claimed: boolean;
+  photoUri?: string;
 };
-export default function ItemCard({ title, place, claimed }: Props) {
+export default function ItemCard({ title, place, claimed, photoUri }: Props) {
   return (
     <View style={[styles.card, claimed && styles.cardClaimed]}>
+      {photoUri && <Image source={{ uri: photoUri }} style={styles.thumb} />}
       <Text style={styles.title}>{title}</Text>
       <Text style={styles.place}>📍 {place}</Text>
       {claimed && <Text style={styles.badge}>✓ Claimed</Text>}
@@ -25,6 +26,12 @@ const styles = StyleSheet.create({
   cardClaimed: {
     opacity: 0.6,
   },
+  thumb: {
+    width: "100%",
+    height: 140,
+    borderRadius: 8,
+    marginBottom: 10,
+  },
   title: {
     fontSize: 18,
     fontWeight: "600",
@@ -39,35 +46,3 @@ const styles = StyleSheet.create({
     fontWeight: "600",
   },
 });
-=======
-import { StyleSheet, Text, View } from 'react-native';
-type Props = {
-title: string;
-place: string;
-};
-export default function ItemCard({ title, place }: Props) {
-return (
-<View style={styles.card}>
-<Text style={styles.title}>{title}</Text>
-<Text style={styles.place}>📍 {place}</Text>
-</View>
-);
-}
-const styles = StyleSheet.create({
-card: {
-backgroundColor: '#ffffff',
-borderRadius: 15,
-padding: 16,
-borderWidth: 1,
-borderColor: '#e5e7eb',
-},
-title: {
-fontSize: 13,
-fontWeight: '600',
-},
-place: {
-marginTop: 4,
-color: '#6b7230',
-},
-});
->>>>>>> acacd5bb5475d3251c53ee4e2d4c035b19275e72
